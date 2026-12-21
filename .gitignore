@@ -1,0 +1,20 @@
+# Track only the source distribution, not local books, models or builds.
+/*
+!/.gitignore
+!/Info.plist
+!/README.txt
+!/build.sh
+!/Sources/
+!/Tools/
+!/Resources/
+/Sources/*
+!/Sources/*.swift
+/Tools/*
+!/Tools/*.swift
+!/Tools/Embed.sh
+!/Tools/Offline.cpp
+/Resources/*
+!/Resources/Model-Notice.txt
+!/Resources/Zhuomo.icns
+!/Resources/colorize.py
+!/Resources/使用说明.txt
